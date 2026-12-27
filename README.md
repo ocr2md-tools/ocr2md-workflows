@@ -1,5 +1,7 @@
 # OCR2MD Workflows — Local PDF-to-Markdown, Obsidian, LaTeX & MCP Utilities
 
+[![Glama MCP server](https://glama.ai/mcp/servers/ocr2md-tools/ocr2md-workflows/badges/score.svg)](https://glama.ai/mcp/servers/ocr2md-tools/ocr2md-workflows)
+
 Companion scripts, workflow checklists, sample files, and a zero-dependency local MCP server for **[OCR2MD](https://ocr2md.com/)** — a free, privacy-first browser workbench that converts digital PDFs locally on `pdf.js` and offers optional browser-local WASM OCR (`Tesseract.js`) for short scanned documents.
 
 ## Browser-Local Tools (Zero File Uploads, No Signup)
